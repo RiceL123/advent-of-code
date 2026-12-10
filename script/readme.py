@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
 
+from datetime import date
 import glob, os, json, math
 import numpy as np
 import matplotlib.pyplot as plt
 import matplotlib.gridspec as gridspec
-
 
 import requests
 import yaml
