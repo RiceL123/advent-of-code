@@ -41,6 +41,6 @@ jobs:
       - name: Commit and push changes
         run: |
           YEAR=$(date -u +'%Y')
-          git add README.md "script/${YEAR}.svg"
+          git add "script/${YEAR}.svg"
           git commit -m'💀 ｡◕‿‿◕｡ 🙇‍♀️'
           git push origin main
